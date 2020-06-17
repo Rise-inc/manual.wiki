@@ -10,7 +10,14 @@ https://rise-r.co.jp/recruit
   
 ## ツールオフ　買取サイト  
 https://tool-off.com  
-WordPressで構築中。現在のテーマは2019/12に作成されたver2で、基本的にこのテーマを編集して運用中。  
+WordPressで構築中。  
+現在のテーマは2019/12に作成されたver2で、基本的にこのテーマを編集して運用中。  
 詳細な運用内部構成、コーディングルールなどは別ページにて説明予定。  
   
 対応リポジトリ：　https://github.com/Rise-inc/tool-off_ver2  
+
+## ツールオフ　買取サイト 
+http://tooloff-repair.com  
+現在若干放置中。要調整。（調整内容・コンテンツ等は今後検討予定）  
+  
+対応リポジトリ：　https://github.com/Rise-inc/tooloff-repair  

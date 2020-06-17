@@ -1,43 +1,30 @@
-ツールオフサイトの更新・修正・新規コンテンツ作成時などに確認おねがいします。
+## 株式会社ライズ 法人サイト  
+https://rise-r.co.jp  
+対応リポジトリ：　https://github.com/Rise-inc/rise-r.co.jp  
+    
+※原則静的HTMLサイトですが、求人コンテンツのみWP化されています。（2020/06時点）  
+WP化の該当ディレクトリ↓  
+https://rise-r.co.jp/recruit  
+対応リポジトリ：　https://github.com/Rise-inc/rise-recruit  
+  
+  
+## ツールオフ　買取サイト  
+https://tool-off.com  
+WordPressで構築中。  
+現在のテーマは2019/12に作成されたver2で、基本的にこのテーマを編集して運用中。  
+詳細な運用内部構成、コーディングルールなどは別ページにて説明予定。  
+  
+対応リポジトリ：　https://github.com/Rise-inc/tool-off_ver2  
 
-## 基本的な更新ルール
-原則、WP管理ページから必要な部分が更新できるように構築していますので、テキストなどを個別編集はしない方向でお願いします。
-（例外的にするページもありますが、そういった部分はパーツ化して、他部分に影響ないように作成してあります。）  
-→日常的なgitでの作業/更新フロー（ページ作成中）  
-
-
-
-## 基本的なページ構成
-* front-page.php
-* page-php
-* single.php
-* archive.php
-* category.php
-* style.css
-* functions.php
-
-WordPressの最小テーマファイルです。
-
-### ./css/以下
-各コンテンツ別に分割したCSSファイルです。
-基本的なルールとしては、
-
-* page.css →　汎用固定ページ用
-* singe.css →　実績ブログの記事ページ用
-* slick.css / slick-theme.css → slick.js用ファイル
-* market_add20200119.css / market_add20200119.scss / market_add20200119.css.map → 買取相場チャート用CSSファイル
-* drawer.css → ハンバーガーメニュー用CSS
-
-上記以外の.cssファイルは、コンテンツごと（主に固定ページ群やカスタム投稿タイプ用）の対応CSSファイルです。
-新規コンテンツ作成の際は、対応した名称でCSSファイルを作って、ここに格納してください。
-
-### style.cssとの使い分け
-style.cssに記述するのは特定のコンテンツに限らず、複数ページで多数登場する内容や、トップページ等のレイアウトに使う汎用的なコードです。
-新コンテンツ作成の際の新規記述は、ここに記述は絶対にしないでください。
-
-### 新規ページ作成時のルールは今後記載します。
-
-### 今後の記載予定（TODO)
-* 新店舗オープン時のフロントエンド側対応
-* 新規コンテンツ作成時の新ファイル
-* コンテンツごとの仕様ページを作る
+## ツールオフ　修理サイト 
+http://tooloff-repair.com  
+現在若干放置中。要調整。（調整内容・コンテンツ等は今後検討予定）  
+  
+対応リポジトリ：　https://github.com/Rise-inc/tooloff-repair  
+  
+  
+## ギター買取王  
+https://guitar-kaitorioh.com/  
+  
+対応リポジトリ　https://github.com/Rise-inc/guitar-kaitorioh_wp  
+※テスト運営中、今後要調整  

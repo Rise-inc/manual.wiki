@@ -2,7 +2,7 @@
 https://rise-r.co.jp  
 対応リポジトリ：　https://github.com/Rise-inc/rise-r.co.jp  
     
-※原則静的HTMLサイトですが、求人コンテンツのみWP化されています。（2020/０６時点）  
+※原則静的HTMLサイトですが、求人コンテンツのみWP化されています。（2020/06時点）  
 WP化の該当ディレクトリ↓  
 https://rise-r.co.jp/recruit  
 対応リポジトリ：　https://github.com/Rise-inc/rise-recruit  

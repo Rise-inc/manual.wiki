@@ -16,8 +16,15 @@ WordPressで構築中。
   
 対応リポジトリ：　https://github.com/Rise-inc/tool-off_ver2  
 
-## ツールオフ　買取サイト 
+## ツールオフ　修理サイト 
 http://tooloff-repair.com  
 現在若干放置中。要調整。（調整内容・コンテンツ等は今後検討予定）  
   
 対応リポジトリ：　https://github.com/Rise-inc/tooloff-repair  
+  
+  
+## ギター買取王  
+https://guitar-kaitorioh.com/  
+  
+対応リポジトリ　https://github.com/Rise-inc/guitar-kaitorioh_wp  
+※テスト運営中、今後要調整  

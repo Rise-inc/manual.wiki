@@ -1,7 +1,7 @@
-現在、社内で運用しているサイトと対応リポジトリの一覧です。  
+## 社内で運用しているサイトと対応リポジトリの一覧です。  
   
   
-## 株式会社ライズ 法人サイト  
+### 株式会社ライズ 法人サイト  
 https://rise-r.co.jp  
 対応リポジトリ：　https://github.com/Rise-inc/rise-r.co.jp  
     
@@ -11,7 +11,7 @@ https://rise-r.co.jp/recruit
 対応リポジトリ　https://github.com/Rise-inc/rise-recruit  
   
   
-## ツールオフ　買取サイト  
+### ツールオフ　買取サイト  
 https://tool-off.com  
 WordPressで構築中。  
 現在のテーマは2019/12に作成されたver2で、基本的にこのテーマを編集して運用中。  
@@ -20,20 +20,23 @@ WordPressで構築中。
 対応リポジトリ　https://github.com/Rise-inc/tool-off_ver2  
   
   
-## ツールオフ　楽天ページ（準EC）  
+### ツールオフ　楽天ページ（準EC）  
 ※現在URL等調整中  
 対応リポジトリ　https://github.com/Rise-inc/ToolOff_Rakuten
   
 
-## ツールオフ　修理サイト 
+### ツールオフ　修理サイト 
 http://tooloff-repair.com  
 現在若干放置中。要調整。（調整内容・コンテンツ等は今後検討予定）  
   
 対応リポジトリ　https://github.com/Rise-inc/tooloff-repair  
   
   
-## ギター買取王  
+### ギター買取王  
 https://guitar-kaitorioh.com/  
   
 対応リポジトリ　https://github.com/Rise-inc/guitar-kaitorioh_wp  
 ※テスト運営中、今後要調整  
+  
+## 各リポジトリ内での基本ルール  
+  
